@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+lib/
+.firebase/
+emulator-data/
+*.log
+.DS_Store
+.env.local
+.env.*.local
+web/dist/
+functions/lib/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.runtimeconfig.json
