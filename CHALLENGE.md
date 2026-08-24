@@ -2,7 +2,12 @@
 
 Work in order. Each task has **acceptance criteria** — when those pass, move on.
 
-Hints point at files, not full answers. Reference solutions live in [`solution/`](./solution/).
+Hints point at files, not full answers.
+
+AI tools are welcome, but use them as a learning aid rather than asking them to
+complete the entire challenge. We highly recommend walking through each task
+yourself—the challenge is short, and understanding each step will be much more
+useful when working on the real CruzHacks codebase.
 
 ---
 
@@ -99,6 +104,5 @@ Reload rules in the emulator after changes (restart or use the Emulator UI).
 
 ## After you're done
 
-1. Compare your work to [`solution/`](./solution/)
-2. Skim the real CruzHacks website + backend repos (links in [RESOURCES.md](./RESOURCES.md))
-3. Optional: open a practice PR on a fork of this repo describing what you learned
+1. Skim the real CruzHacks website + backend stack (links in [RESOURCES.md](./RESOURCES.md))
+2. Open a practice PR on a fork of this repo describing what you learned

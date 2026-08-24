@@ -55,7 +55,9 @@ Open the app: http://localhost:5173
 
 See **[CHALLENGE.md](./CHALLENGE.md)** for tasks and acceptance criteria.
 
-Stuck? Check **[solution/](./solution/)** for reference implementations (try yourself first).
+AI tools are welcome, but don't ask them to complete the whole challenge for
+you. This is a short walkthrough, and working through each step yourself will
+help you understand the stack.
 
 Learning links: **[RESOURCES.md](./RESOURCES.md)**
 

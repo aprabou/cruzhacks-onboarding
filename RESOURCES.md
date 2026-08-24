@@ -23,11 +23,6 @@ Short, stack-mapped links. Prefer these over random tutorials.
 | Security rules | https://firebase.google.com/docs/firestore/security/get-started |
 | Emulator suite | https://firebase.google.com/docs/emulator-suite |
 
-## CruzHacks live code (read after the challenge)
-
-- Website patterns: `src/utils/firebaseapp.ts`, `src/utils/apis/cloudFunctions.ts`, hooks under `src/hooks/`
-- Backend: [CruzHacks 2024 backend](https://github.com/CruzHacks/cruzhacks-2024-backend) (Cloud Functions + rules)
-
 ## Local tips
 
 - **Java required** for Firestore/Auth emulators
